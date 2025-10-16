@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/stone-paper-scissor/static/css/main.bbfd7407.css",
+    "main.js": "/stone-paper-scissor/static/js/main.53180bc6.js",
+    "index.html": "/stone-paper-scissor/index.html",
+    "main.bbfd7407.css.map": "/stone-paper-scissor/static/css/main.bbfd7407.css.map",
+    "main.53180bc6.js.map": "/stone-paper-scissor/static/js/main.53180bc6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bbfd7407.css",
+    "static/js/main.53180bc6.js"
+  ]
+}
