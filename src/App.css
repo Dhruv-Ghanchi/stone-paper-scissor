@@ -1,0 +1,34 @@
+.choice-btn {
+  transition: transform 0.2s;
+}
+
+.choice-btn:hover {
+  transform: scale(1.2);
+}
+
+.result-box {
+  transition: all 0.3s ease-in-out;
+}
+
+.tip-box {
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+h1 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.choice-btn {
+  transition: transform 0.2s;
+}
+.choice-btn:hover {
+  transform: scale(1.2) rotate(-5deg);
+}
+
+table {
+  font-size: 0.9rem;
+}
+
+h1 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
